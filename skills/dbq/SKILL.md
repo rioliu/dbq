@@ -1,7 +1,7 @@
 ---
 name: dbq
 description: Query and explore databases (MySQL, PostgreSQL, SQL Server, Oracle, SQLite) through the guarded dbq CLI with read-only-by-default cred profiles. Use when the user asks to run SQL, query data, inspect tables or schema, check data for a bug fix, or analyze database contents. Covers dbq commands, exit codes, guardrails, and credential-handling rules.
-license: MIT
+license: LicenseRef-MITNC-1.0
 metadata:
   author: Rio Liu
   repository: https://github.com/rioliu/dbq

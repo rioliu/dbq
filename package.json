@@ -3,7 +3,7 @@
   "version": "0.2.2",
   "description": "Pi Agent package for dbq: guarded multi-database access (skill + docs)",
   "keywords": ["pi-package", "database", "cli", "security", "readonly"],
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "repository": {
     "type": "git",
     "url": "https://github.com/rioliu/dbq.git"
